@@ -1,4 +1,5 @@
 <?php
+require_once('admin_auth.php');
 
 require_once('connection.php');
 $carid=$_GET['id'];
