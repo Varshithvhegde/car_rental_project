@@ -1,3 +1,4 @@
+<?php session_start(); ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -174,8 +175,8 @@ body{
                 if($pass  == $db_password)
                 {
                     
-                    // session_start();
-                    // $_SESSION['email'] = $email;
+                    session_regenerate_id(true);
+                    $_SESSION['admin'] = $row['ADMIN_ID'];
                     echo '<script>alert("Welcome ADMINISTRATOR!");</script>';
                     header("location: admindash.php");
                     

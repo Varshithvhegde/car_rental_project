@@ -1,4 +1,5 @@
 <?php
+require_once('admin_auth.php');
 if(isset($_POST['addcar']) ){
     require_once('connection.php');
    echo "<prev>";
